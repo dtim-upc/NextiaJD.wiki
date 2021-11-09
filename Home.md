@@ -1,11 +1,9 @@
-# Home
-
 NextiaJD is a library that supports data discovery based on data profiles and machine learning algorithms to find joinable attributes in heterogeneous datasets
 
 ## Resources
 
 * Tutorial
-
+* Profiling
 
 
 ## Installing
