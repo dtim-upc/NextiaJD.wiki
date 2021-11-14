@@ -1,4 +1,4 @@
-This tutorials are made using Scala 2.12 and NextiaJD 1.0.1
+These tutorials are made using Scala 2.12 and NextiaJD 1.0.1
 
 ## Introductions & core concepts
 
