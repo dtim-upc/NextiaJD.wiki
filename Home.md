@@ -2,7 +2,7 @@ NextiaJD is a library that supports data discovery based on data profiles and ma
 
 ## Resources
 
-* Tutorial
+* [[Tutorials]]
 * Profiling
 
 
