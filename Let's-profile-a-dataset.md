@@ -6,6 +6,11 @@ val spark = SparkSession
       .master("local[*]")
       .getOrCreate()
 ````
+Note that this tutorial requires to import the implicit class. You can import it like this:
+
+````
+import edu.upc.essi.dtim.NextiaJD.implicits
+````
 ## Profiling your first dataset
 
 Now, let's get started with our first profile. We will need to read a dataset using Apache Spark read method. For reading a csv file, you can use the following method: 
