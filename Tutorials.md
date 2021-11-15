@@ -4,4 +4,4 @@ These tutorials are made using Scala 2.12 and NextiaJD 1.0.2 For installation pl
 
 - [[Let's profile a dataset]]
 - [[Compute multiple profiles]]
-- [Let's make some discoveries]()
+- [[Let's do data discovery]]
