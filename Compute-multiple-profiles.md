@@ -6,6 +6,11 @@ val spark = SparkSession
       .master("local[*]")
       .getOrCreate()
 ````
+Note that this tutorial requires to import the implicit class. You can import it like this:
+
+````
+import edu.upc.essi.dtim.NextiaJD.implicits
+````
 ## Profiling multiple dataset
 
 There are different ways to profile multiple datasets. But for this example, we will asume a csv file with all the datasets information we would like to profile. This csv file will contain the columns dataset, path and delimiter and will look something like the following:
